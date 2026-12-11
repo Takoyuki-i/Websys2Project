@@ -15,7 +15,7 @@ if (PHP_OS_FAMILY === 'Darwin') {
     $password   = "";
     $port       = 3306;
 }
-
+//test
 // Create connection
 $conn = new mysqli($servername, $username, $password, $dbname, $port);
 
