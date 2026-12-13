@@ -1,0 +1,200 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: #242d3a;
+    background: #f5f7fa;
+    font: 14px/1.5 Arial, sans-serif;
+}
+
+a {
+    color: #345b8c;
+    text-decoration: none;
+}
+
+button {
+    padding: 9px 13px;
+    border: 0;
+    border-radius: 4px;
+    color: #fff;
+    background: #345b8c;
+    cursor: pointer;
+    font: inherit;
+}
+
+button:hover {
+    background: #28486f;
+}
+
+.login-box {
+    width: min(100% - 32px, 400px);
+    margin: 10vh auto;
+    padding: 28px;
+    border: 1px solid #e1e6ec;
+    border-radius: 5px;
+    background: #fff;
+}
+
+.login-box h1 {
+    margin: 24px 0 5px;
+}
+
+.login-box > p {
+    color: #606b79;
+}
+
+.login-box form {
+    display: grid;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.login-box label,
+.admin-form label {
+    display: grid;
+    gap: 5px;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+.help-text {
+    margin: -5px 0 13px;
+    color: #606b79;
+    font-size: 12px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #cbd4df;
+    border-radius: 3px;
+    color: #242d3a;
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.error,
+.message {
+    padding: 10px;
+    border-radius: 3px;
+}
+
+.error {
+    color: #812d28;
+    background: #ffefed;
+}
+
+.success {
+    color: #285d38;
+    background: #e9f5eb;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px max(20px, calc((100% - 1000px) / 2));
+    border-bottom: 1px solid #e1e6ec;
+    background: #fff;
+}
+
+.admin-header > a {
+    font-weight: bold;
+}
+
+.admin-header > div {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.admin-header form {
+    margin: 0;
+}
+
+.admin-header button {
+    padding: 5px 9px;
+    color: #345b8c;
+    background: #edf2f8;
+}
+
+.admin-main {
+    width: min(100% - 32px, 900px);
+    margin: 30px auto 60px;
+}
+
+.admin-main > h1 {
+    margin-bottom: 5px;
+}
+
+.admin-main > p {
+    color: #606b79;
+}
+
+.admin-section {
+    margin-top: 24px;
+    padding: 22px;
+    border: 1px solid #e1e6ec;
+    border-radius: 5px;
+    background: #fff;
+    scroll-margin-top: 20px;
+}
+
+.admin-section h2 {
+    margin: 0 0 17px;
+}
+
+.admin-section h3 {
+    margin: 0 0 14px;
+}
+
+.admin-form {
+    display: block;
+}
+
+.admin-form button {
+    margin-top: 2px;
+}
+
+.add-form {
+    margin-bottom: 18px;
+    padding: 17px;
+    border: 1px solid #e1e6ec;
+    border-radius: 4px;
+    background: #f9fafc;
+}
+
+.record {
+    margin-top: 14px;
+    padding: 17px;
+    border: 1px solid #e1e6ec;
+    border-radius: 4px;
+}
+
+.record form + form {
+    margin-top: 8px;
+}
+
+.delete-button {
+    color: #8a302b;
+    background: #fae9e7;
+}
+
+.delete-button:hover {
+    background: #f4d8d5;
+}
+
+@media (max-width: 550px) {
+    .admin-header {
+        padding-inline: 15px;
+    }
+
+    .admin-section {
+        padding: 16px;
+    }
+}
